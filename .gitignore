@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+vector_db/80ecda99-f82c-4360-9444-c3d7cd141e1f/
+vector_db/chroma.sqlite3
